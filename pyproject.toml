@@ -1,0 +1,21 @@
+[project]
+name = "mcp-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "SachinTlgt", email = "sachintlgt@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "mcp>=2.4.1",
+    "python-dotenv>=1.2.5",
+    "ruff>=0.17.8",
+]
+
+[project.scripts]
+mcp-project = "mcp_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
